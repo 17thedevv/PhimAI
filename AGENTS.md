@@ -19,4 +19,4 @@ Nghiên cứu và xây dựng con đường phân phối phim ngắn/漫剧 AI T
 - Giữ các tài liệu trong research/, dữ liệu trong data/ và báo cáo trong reports/ nhất quán.
 - Với dữ liệu mới, cập nhật ngày kiểm tra và thay đổi cả PROJECT_STATUS.md lẫn báo cáo Phase 0 khi kết luận bị ảnh hưởng.
 - Phase 1 (Dreagen MCP) chỉ thực hiện sau khi người dùng chấp thuận tích hợp. Chỉ bắt đầu với thao tác đọc; mọi thao tác làm thay đổi tài khoản hoặc đăng bài cần xác nhận riêng.
-- Chỉ thiết kế pipeline lồng tiếng/phát hành toàn tập sau khi có ít nhất một nguồn phim và phạm vi quyền sử dụng được xác minh bằng văn bản.
+- Có thể xây dựng công cụ pipeline tổng quát với chốt quyền fail-closed trước khi có phim. Chỉ nhận, đọc, dịch, lồng tiếng, dựng hoặc phát hành nội dung cụ thể sau khi văn bản cấp quyền đã được rà soát cho đúng asset, lãnh thổ, ngôn ngữ, nền tảng, thời hạn và các quyền tương ứng.

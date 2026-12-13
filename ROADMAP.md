@@ -1,35 +1,28 @@
-# Lộ trình
+# Lộ trình PhimAI
 
-## Phase 0 — Nghiên cứu và kiểm chứng nền tảng
+## Phase 0 — Khảo sát ban đầu
 
-**Trạng thái: hoàn thành, 2026-12-14.**
+**Hoàn thành — 14-12-2026.** Nghiên cứu nền tảng, thị trường phim ngắn AI Trung Quốc, điều khoản và mô hình phân phối. Kết quả lưu trong [báo cáo Phase 0](reports/phase_0_report.md).
 
-- Đã rà soát các nền tảng ban đầu, tìm kiếm thị trường tiếng Trung, điều khoản cấp quyền và mô hình doanh thu.
-- Kết luận: chưa có căn cứ để phát hành phim toàn tập tại Việt Nam với chi phí bằng không; affiliate clip là hướng có thể thử sau khi xác minh offer và quyền.
-- Kết quả: [reports/phase_0_report.md](reports/phase_0_report.md).
+## Phase 1 — Affiliate và Dreagen/Ecomobi
 
-## Phase 1 — Affiliate, Dreagen MCP và doanh thu đầu tiên
+**Đã hoàn tất theo phạm vi Phase 1; tạm dừng mở rộng.** Đã kiểm thử Dreagen MCP chỉ đọc và ghi nhận offer Ecomobi. Chưa có video/offer đủ quyền để đăng. Báo cáo lịch sử: [Phase 1](reports/phase_1_report.md). Không tiếp tục nghiên cứu affiliate trong Phase 2.
 
-**Trạng thái: một task Dreagen được tìm thấy; các bước dùng video đang chờ quyền và lựa chọn của người dùng.**
+## Phase 2 — Tăng trưởng kênh phim AI tiếng Việt
 
-1. **Dreagen MCP:** đã thêm endpoint Streamable HTTP chính thức vào Codex sau khi sao lưu config; OAuth CLI báo thành công với scope đọc catalog, media và account. Lỗi tools/list 404 không tái hiện theo đúng handshake.
-2. **Catalog:** task DramaBox promotion đang mở. Mô hình CPS; GEO, rate cụ thể của task, payout threshold và quyền bản địa hóa/chỉnh sửa chưa rõ. Không có task fixed-per-view hoặc task tạo nội dung phù hợp trong các truy vấn đã kiểm tra.
-3. **Ecomobi:** hai offer short-drama công khai (Short Drama Apps và ReelShort), đều CPS; quy trình đăng ký và cách rút tại Việt Nam có hướng dẫn, nhưng ngưỡng follower, duyệt và Vietnam GEO cần xem trong tài khoản.
-4. **Video/post đầu tiên:** chưa tạo vì chưa có asset và giấy phép cụ thể. Không đăng công khai.
-5. **Pipeline:** đã tạo bộ khung local với Rights Verification fail-closed, FFmpeg, human approval, handoff thủ công và CSV tracking. Chưa chạy trên video.
+**Đang thực hiện — 14-12-2026.**
 
-### Điều kiện để Phase 1 sẵn sàng đăng
+1. Nghiên cứu kênh/định dạng có view công khai; hoàn tất báo cáo đối thủ, nhịp kể và content tests.
+2. Tìm source phim Trung Quốc có giấy phép công khai: hiện chưa có candidate miễn phí với quyền Việt Nam, dịch/lồng tiếng/chỉnh sửa và phân phối công khai.
+3. Xây pipeline local: license gate → nhận dạng lời thoại → xuất tệp để Codex dịch → TTS local → SRT → FFmpeg preview → người dùng duyệt → gói metadata đăng thủ công → CSV tăng trưởng. **Đã triển khai; FFmpeg/dependencies local đã cài. Chưa chạy trên phim Trung Quốc có license.**
+4. Chuẩn bị nhận diện kênh, mô tả, pilot script, caption và lịch thử nghiệm.
+5. **Đã tạo** video pilot motion-comic gốc 32,32 giây, 720×1280/20 fps, bằng hình tự tạo và TTS local; SRT tiếng Việt đi kèm. Bản nháp nằm trong `local/drafts/`, chưa đăng. Xem và duyệt trước khi phát hành.
+6. Theo dõi views, retention, engagement và tăng followers theo từng nền tảng.
 
-- Xác nhận campaign chấp nhận người đăng và khán giả ở Việt Nam.
-- Có tài liệu bằng văn bản cho đúng asset, thời hạn, lãnh thổ, ngôn ngữ, nền tảng và cách dùng thương mại; xác nhận riêng dịch, phụ đề, lồng tiếng, cắt dựng và âm thanh.
-- Xác nhận payout method, threshold, lịch và tỷ lệ/task reward.
-- Có link tracking do nền tảng cấp.
-- Người dùng xem và duyệt đúng bản video/caption trước khi tự đăng.
+**Cổng quyền:** video nguồn chỉ được đưa vào pipeline sau khi có giấy phép bằng văn bản cho đúng asset, bên cấp có thẩm quyền, VN, tiếng Việt, kênh, thời hạn, download hợp pháp, dịch, phụ đề, lồng tiếng, chỉnh sửa, phân phối và kiếm tiền. Script fail-closed nếu thiếu trường hoặc SHA-256 không khớp.
 
-## Phase 2 — Nguồn phim có quyền
+**Cổng đăng:** chỉ tạo gói đăng sau khi người dùng đã xem/approve đúng hash của preview. Xuất bản công khai luôn do người dùng thực hiện thủ công.
 
-Chưa bắt đầu. Chỉ mở khi có title cụ thể và văn bản quyền bao gồm Việt Nam, tiếng Việt, kênh, thời hạn, quyền dịch/lồng tiếng/chỉnh sửa, thương mại, Content ID và quyền cấp lại (nếu cần).
+## Hướng đã tạm dừng
 
-## Phase 3 — Mở rộng automation
-
-Chưa bắt đầu. Bộ khung Phase 1 chỉ chuẩn bị draft local, không gọi API trả phí và không tự đăng. Chỉ mở rộng sau khi campaign, quyền video và cơ chế tracking được xác minh.
+Affiliate, Dreagen, Ecomobi và phát triển website/dashboard đều tạm dừng. Tài liệu Phase 0/1 chỉ giữ làm lịch sử, không tiếp tục nghiên cứu lại trong Phase 2.

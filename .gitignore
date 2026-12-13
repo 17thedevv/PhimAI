@@ -35,3 +35,11 @@ data/rights/*
 __pycache__/
 *.py[cod]
 node_modules/
+.venv/
+models/
+cache/
+.cache/
+tools/ffmpeg/
+*.onnx
+*.safetensors
+*.gguf

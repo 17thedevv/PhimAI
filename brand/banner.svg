@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 1440" role="img" aria-labelledby="title desc">
+  <title id="title">Ngày Tái Sinh — Sống lại một lần, lật ngược số phận</title>
+  <desc id="desc">Banner kênh với bình minh đỏ, thành phố và vòng lặp thời gian.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171722"/>
+      <stop offset=".58" stop-color="#282137"/>
+      <stop offset="1" stop-color="#11131B"/>
+    </linearGradient>
+    <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3B562"/>
+      <stop offset="1" stop-color="#F05A47"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#F05A47" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#F05A47" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="2560" height="1440" fill="url(#bg)"/>
+  <circle cx="1900" cy="660" r="570" fill="url(#glow)"/>
+  <path d="M0 1050 220 960l120 36 180-200 170 96 140-142 160 145 180-208 130 124 140-170 170 128 150-116 250 184 160-86 280 160v529H0z" fill="#11131B" opacity=".94"/>
+  <circle cx="1850" cy="710" r="250" fill="url(#dawn)" opacity=".92"/>
+  <path d="M1500 710h700v35h-700zm60 80h580v27h-580zm80 68h420v22h-420z" fill="#18151F" opacity=".85"/>
+  <circle cx="1850" cy="710" r="405" fill="none" stroke="#F4F2EE" stroke-opacity=".19" stroke-width="12"/>
+  <path d="M2160 460a405 405 0 0 1 48 524" fill="none" stroke="#F05A47" stroke-width="24" stroke-linecap="round"/>
+  <path d="m2194 976-5 70 65-39" fill="#F05A47"/>
+  <text x="330" y="590" fill="#F4F2EE" font-family="Arial, sans-serif" font-size="110" font-weight="700" letter-spacing="8">NGÀY TÁI SINH</text>
+  <text x="340" y="700" fill="#F3B562" font-family="Arial, sans-serif" font-size="42" letter-spacing="9">SỐNG LẠI MỘT LẦN · LẬT NGƯỢC SỐ PHẬN</text>
+  <text x="340" y="820" fill="#F4F2EE" fill-opacity=".76" font-family="Arial, sans-serif" font-size="34">Tận thế · Trọng sinh · Hệ thống · Sinh tồn</text>
+</svg>

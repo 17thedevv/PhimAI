@@ -1,0 +1,5 @@
+# Local transcription and Vietnamese TTS. FFmpeg is installed separately.
+# Versions checked on 2026-12-14; model weights download locally on first use.
+faster-whisper==1.2.1
+vieneu==3.8.7
+Pillow==13.0.0

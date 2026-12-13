@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Ngày Tái Sinh</title>
+  <desc id="desc">Vòng lặp thời gian mở quanh mặt trời đỏ đang mọc.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#252336"/>
+      <stop offset="1" stop-color="#11131B"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3B562"/>
+      <stop offset="1" stop-color="#F05A47"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="210" fill="url(#sky)"/>
+  <circle cx="512" cy="422" r="238" fill="none" stroke="#F4F2EE" stroke-opacity=".16" stroke-width="18"/>
+  <path d="M694 267a238 238 0 0 1 35 313" fill="none" stroke="#F05A47" stroke-width="28" stroke-linecap="round"/>
+  <path d="m740 584-14 80 73-35" fill="#F05A47"/>
+  <circle cx="512" cy="476" r="122" fill="url(#sun)"/>
+  <path d="M286 536h452v22H286zm54 53h344v18H340zm56 47h232v16H396z" fill="#11131B" opacity=".84"/>
+  <path d="M181 701h662" stroke="#F4F2EE" stroke-opacity=".24" stroke-width="3"/>
+  <text x="512" y="788" text-anchor="middle" fill="#F4F2EE" font-family="Arial, sans-serif" font-size="57" font-weight="700" letter-spacing="5">NGÀY TÁI SINH</text>
+  <text x="512" y="844" text-anchor="middle" fill="#F3B562" font-family="Arial, sans-serif" font-size="25" letter-spacing="7">SỐNG LẠI · LẬT NGƯỢC</text>
+</svg>

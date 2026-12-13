@@ -1,29 +1,41 @@
 # Trạng thái dự án
 
-**Cập nhật:** 2026-12-14 (Asia/Bangkok)  
-**Giai đoạn:** Phase 0 hoàn thành; Phase 1 đã nghiên cứu và tích hợp MCP ở chế độ đọc. Chưa có video được cấp quyền đủ rõ để sản xuất hoặc đăng.
+**Cập nhật:** 14-12-2026 (Asia/Bangkok)
+**Giai đoạn:** Phase 2 — Social Media Growth
+**Mục tiêu hiện tại:** xây dựng kênh phim AI tiếng Việt, thử định dạng và tích lũy người xem. Affiliate, Dreagen/Ecomobi và website đang tạm dừng.
 
-## Kết luận hiện tại
+## Đã hoàn thành trong Phase 2
 
-- Dreagen MCP đã được thêm vào cấu hình Codex qua endpoint chính thức. Bản sao trước thay đổi: [config.toml.bak.phase1-20261214](C:/Users/84387/.codex/config.toml.bak.phase1-20261214).
-- Lỗi HTTP 404 của tools/list không tái hiện khi dùng đúng chuỗi Streamable HTTP và session ID; lần thử mới trả HTTP 200. Không đủ log để quy nguyên nhân cho một lỗi cụ thể.
-- Đã kiểm tra Dreagen bằng các công cụ catalog chỉ đọc. Tìm được task DramaBox mở nhưng chưa có GEO, rate cụ thể theo task, payout threshold hay giấy phép dịch/chỉnh sửa. Không tìm thấy task fixed-per-post hoặc per-valid-view khớp các truy vấn nội dung hiện tại.
-- Ecomobi Passio công khai hai offer phim ngắn CPS, đăng ký Standard miễn phí và rút về ngân hàng nội địa theo hướng dẫn chung. Chưa xác minh được account review, GEO Việt Nam trong dashboard hoặc follower threshold áp dụng cho short-drama offer.
-- Chưa nhận được footage hoặc văn bản quyền cho task cụ thể. Không tạo video, link affiliate, hoặc bài đăng; không nhận task hay hợp đồng.
-- Đã thêm một pipeline local có chốt quyền. Pipeline hiện sẽ dừng vì rights manifest chưa được xác minh.
+- Đọc lại trạng thái và báo cáo Phase 0/1 trước khi đổi mục tiêu; giữ nguyên các tài liệu đó làm lịch sử.
+- Nghiên cứu kênh Việt có view công khai, thời lượng, genre và format; tổng hợp vào [nghiên cứu Phase 2](research/phase2_social_growth.md).
+- Tìm chính sách hợp tác/rights cho nguồn phim Trung Quốc: chưa tìm thấy catalog miễn phí có giấy phép rõ cho Việt Nam, tiếng Việt, biên tập và phân phối công khai. Không tải/ghi lại/xử lý footage.
+- Tạo [pipeline Phase 2](scripts/phase2_pipeline.py) có quyền fail-closed, xác minh SHA-256, faster-whisper, xuất JSON cho Codex dịch, tạo phụ đề, TTS VieNeu local, dựng preview dọc bằng FFmpeg, human approval, metadata đăng thủ công và metrics CSV.
+- Chọn công cụ: faster-whisper 1.2.1 (MIT) và VieNeu-TTS 3.8.7 (Apache-2.0 theo model card; không dùng API hosted); loại ZeroTTS preset khỏi phát hành vì model card chỉ cho evaluation/demo.
+- Cài FFmpeg/FFprobe 9.1 build local, checksum khớp upstream; cài dependencies Python vào `.venv` (đã bị Git ignore).
+- Soạn bộ nhận diện “Ngày Tái Sinh”, SVG logo/banner, channel description, pilot teaser script, caption và lịch thử trong [brand kit](brand/channel_kit.md).
+- Tạo pilot motion-comic nguyên bản 32,32 giây, 720×1280/20 fps, bằng hình tự vẽ, VieNeu-TTS local và FFmpeg; SRT tiếng Việt đi kèm. Bản nháp chỉ nằm trong `local/drafts/`, chưa đăng. Kịch bản không dùng phim/footage hay âm thanh bên thứ ba.
+- Cập nhật [ROADMAP](ROADMAP.md), hướng dẫn [automation](automation/README.md) và quy tắc project.
 
-## Các bước cần người dùng thực hiện
+## Blocker và giới hạn hiện tại
 
-1. Tự đăng ký Passio tại [account.passio.eco/register](https://account.passio.eco/register), xác minh email, liên kết kênh thật và xem campaign Short Drama/ReelShort trong dashboard.
-2. Trước khi chọn offer, kiểm tra Vietnam GEO, điều kiện follower/account, media rules, ngưỡng rút, thuế và lịch thanh toán trên tài khoản.
-3. Với Dreagen, xem trang task [DramaBox promotion](https://dreagen.ai/app/plaza/dbx2plz) và chi tiết phim trong Drama Picks. Chỉ claim khi đã đọc rate và quyền cụ thể; không gửi mật khẩu/mã đăng nhập trong chat.
-4. Sau khi có văn bản cho phép dùng video tại Việt Nam, bằng tiếng Việt, trên kênh đã chọn, cập nhật rights manifest để pipeline có thể xử lý một bản sao được cấp quyền.
+- Chưa có title/video Trung Quốc kèm quyền tái phân phối/Việt hóa đủ scope. Vì vậy chưa có video Việt hóa hợp pháp từ nguồn Trung Quốc.
+- Chưa có title/video Trung Quốc kèm quyền tái phân phối/Việt hóa đủ scope; pipeline nguồn được triển khai nhưng chưa chạy trên phim có license.
+- Không chạy bộ test theo yêu cầu phát triển hiện tại. Chưa đăng nội dung hoặc tạo tài khoản mạng xã hội.
+- Tên “Ngày Tái Sinh” là đề xuất; chưa kiểm tra handle/trademark, chưa tạo hoặc đăng ký tài khoản.
 
-## Tệp kết quả
+## Bước tiếp theo
 
+1. Người dùng xem và duyệt bản pilot cùng caption; chỉ tự đăng sau khi phê duyệt nội dung và kênh.
+2. Nếu chọn nguồn Trung Quốc: lấy văn bản license từ chủ sở hữu/đơn vị được ủy quyền, bảo đảm scope VN/tiếng Việt/nền tảng và quyền chuyển thể; xác minh bằng template pipeline trước khi nhận asset.
+3. Dùng [tracker metrics](automation/README.md) để nhập snapshot analytics gốc; so sánh retention và follows trên mỗi 1.000 lượt xem.
+4. Kiểm tra tên/handle và tạo kênh do người dùng tự thao tác.
+
+## Tệp chính
+
+- [Báo cáo Phase 2](reports/phase_2_report.md)
+- [Nghiên cứu kênh, định dạng và quyền](research/phase2_social_growth.md)
+- [Bộ nhận diện và nội dung](brand/channel_kit.md)
+- [Pipeline Python](scripts/phase2_pipeline.py)
+- [Hướng dẫn chạy pipeline](automation/README.md)
+- [Báo cáo Phase 0](reports/phase_0_report.md)
 - [Báo cáo Phase 1](reports/phase_1_report.md)
-- [Nghiên cứu Ecomobi](research/ecomobi.md)
-- [Nghiên cứu Dreagen MCP](research/dreagen_mcp.md)
-- [Pipeline local](automation/README.md)
-
-Xem thêm [ROADMAP.md](ROADMAP.md) và các tài liệu trong thư mục research.
