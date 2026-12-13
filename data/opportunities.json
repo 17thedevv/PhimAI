@@ -1,0 +1,108 @@
+{
+  "checked_on": "2026-12-14",
+  "timezone": "Asia/Bangkok",
+  "note": "Ten screened leads beyond the initial project list. They are not ten verified offers. Status and conditions must be rechecked before participation.",
+  "opportunities": [
+    {
+      "id": "dreagen_dramabox_promotion",
+      "name": "Dreagen DramaBox drama promotion",
+      "url": "https://dreagen.ai/app/plaza/dbx2plz",
+      "type": "affiliate_cps_task",
+      "published_terms": "read-only catalog returned an open task with 1000 available slots; CPS on platform-confirmed orders; supported channels TikTok, YouTube, Facebook and Instagram",
+      "fit": "conditional_candidate",
+      "unverified": ["Vietnam publisher and audience GEO", "exact rate for selected drama", "valid-order rules and attribution window", "withdrawal minimum, method and timing for this task", "written rights for exact asset, Vietnamese translation, subtitles, voiceover and editing"],
+      "source_status": "live_mcp_read_only_task_details_and_self_published_platform_faq"
+    },
+    {
+      "id": "ecomobi_short_drama",
+      "name": "Ecomobi Passio short-drama campaign",
+      "url": "https://ecomobi.com/short-drama-affiliate-program/",
+      "type": "affiliate_cps",
+      "published_terms": "Short Drama Apps: 30% of valid recharges, global, 30-day cookie, credit to Passio on the 15th of T+1; ReelShort: 30%, global except China, last-touch, additional 10% reward at 5% click-to-valid-top-up, credit on the 25th of T+1; only authorized free-episode footage may be edited",
+      "fit": "conditional_candidate",
+      "unverified": ["Vietnam GEO for selected offer", "account approval and applicable follower threshold", "current withdrawal minimum in user's dashboard", "specific drama/app and authorized media list", "independent payment proof"],
+      "source_status": "self_published"
+    },
+    {
+      "id": "reelshort_rsboost",
+      "name": "ReelShort RS Boost",
+      "url": "https://cps.reelshort.com/",
+      "type": "direct_affiliate",
+      "published_terms": "official domain/resource square and support email visible; commission and payout rules not public without account",
+      "fit": "needs_terms_review",
+      "unverified": ["Vietnam creator eligibility", "Vietnam audience GEO", "rate", "minimum withdrawal", "payment method"]
+    },
+    {
+      "id": "awin_reelshort_us",
+      "name": "Awin ReelShort US",
+      "url": "https://ui.awin.com/merchant-profile/130213",
+      "type": "affiliate_network_offer",
+      "published_terms": "17%-20% CPS seasonal offer for Dec 2026; GEO US only; DSP suspended from Dec 1 2026; approved organic creators may continue",
+      "fit": "not_for_vietnam_audience",
+      "unverified": ["future rate", "publisher-specific approval"]
+    },
+    {
+      "id": "short_drama_creator_center",
+      "name": "Short Drama Creator Center",
+      "url": "https://www.shortdramas.com/",
+      "type": "creator_and_rights_holder_platform",
+      "published_terms": "accepts writers, directors, actors and rights holders; shares are contractual",
+      "fit": "not_a_promo_affiliate_offer",
+      "unverified": ["Vietnam participation", "overseas rights scope", "current monetization requirements"]
+    },
+    {
+      "id": "bluefriday_global",
+      "name": "BlueFriday AI comics global distribution",
+      "url": "https://bluefriday.cn/services/ai-comics",
+      "type": "b2b_distribution",
+      "published_terms": "seeks studios/creators with original or licensed content; budget and project scope negotiated",
+      "fit": "rights-holder_or_studio_only",
+      "unverified": ["operator verification", "pricing", "specific distribution rights"]
+    },
+    {
+      "id": "scdrama_global",
+      "name": "SCDRAMA global distribution",
+      "url": "https://www.scdrama.com/service-global",
+      "type": "producer_and_distributor",
+      "published_terms": "self-reports distribution network, localization and a business contact",
+      "fit": "rights-holder_or_producer_only",
+      "unverified": ["specific title rights", "individual affiliate access", "rates"]
+    },
+    {
+      "id": "velloflix",
+      "name": "VelloFlix",
+      "url": "https://velloflix.com/cooperation-policy/",
+      "type": "content_distribution",
+      "published_terms": "cooperation policy claims global non-exclusive playback and localization rights for accepted works",
+      "fit": "only_if_user_owns_or_controls_rights",
+      "unverified": ["operator", "revenue split", "minimums", "proof of payments"]
+    },
+    {
+      "id": "eclicktech_alibaba",
+      "name": "Eclicktech and Alibaba Cloud AI drama export alliance",
+      "url": "https://www.eclicktech.com.cn/html/company/1071.html",
+      "type": "b2b_infrastructure_and_marketing",
+      "published_terms": "framework cooperation for production, localization, growth and monetization services",
+      "fit": "not_an_open_creator_offer",
+      "unverified": ["application route", "terms", "cost"]
+    },
+    {
+      "id": "huace_overseas_channels",
+      "name": "Huace / Huajuchang overseas channel network",
+      "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-23/1c0b079b-8a1b-490b-ad8e-3de538a56fb7.PDF",
+      "type": "rights_holder_and_channel_network",
+      "published_terms": "company filing reports short-drama channels across YouTube/Facebook in 13 languages including Vietnamese",
+      "fit": "business_rights_enquiry_only",
+      "unverified": ["open publisher onboarding", "title rights available", "rates"]
+    },
+    {
+      "id": "one_degree_short_drama",
+      "name": "1du.tv short drama co-creation",
+      "url": "https://1du.tv/en/index.html",
+      "type": "project_co_creation",
+      "published_terms": "invitation-only, entity/right-chain review, project investment and per-project settlement",
+      "fit": "not_for_zero_capital_distribution",
+      "unverified": ["operator independent verification", "project availability for Vietnam"]
+    }
+  ]
+}

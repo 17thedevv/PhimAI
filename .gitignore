@@ -1,0 +1,37 @@
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+auth.json
+credentials.json
+*.token
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local media, drafts, subtitles, and publish bundles
+media/
+drafts/
+publish/
+local/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.srt
+*.ass
+*.ssa
+
+# Private license evidence and local tracking exports
+data/rights/*
+!data/rights/*.template.json
+*.csv
+*.log
+
+# Python and JavaScript build artifacts
+__pycache__/
+*.py[cod]
+node_modules/

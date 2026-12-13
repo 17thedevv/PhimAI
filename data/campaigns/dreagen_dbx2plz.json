@@ -1,0 +1,31 @@
+{
+  "id": "dbx2plz",
+  "title": "DramaBox drama promotion",
+  "platform": "Dreagen",
+  "publisher": "DramaBox",
+  "category": "promote",
+  "status_at_review": "open",
+  "available_slots_at_review": 1000,
+  "social_channels": ["TikTok", "YouTube", "Facebook", "Instagram"],
+  "payment": {
+    "model": "CPS",
+    "basis": "commission on platform-confirmed orders through the personal promotion link or code",
+    "task_rate": null,
+    "withdrawal_threshold": null,
+    "payout_method": null,
+    "payout_timing": null,
+    "note": "The exact task rate is shown in Drama Picks before claiming. Public default DramaBox rates are reference only and are not confirmed for this task."
+  },
+  "rights": {
+    "status": "unverified",
+    "geo": null,
+    "materials_received": false,
+    "translation": null,
+    "subtitles": null,
+    "voiceover": null,
+    "editing": null,
+    "proof": null
+  },
+  "source": "https://dreagen.ai/app/plaza/dbx2plz",
+  "checked_date": "2026-12-14"
+}

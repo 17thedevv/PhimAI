@@ -1,0 +1,140 @@
+{
+  "checked_on": "2026-12-14",
+  "timezone": "Asia/Bangkok",
+  "platforms": [
+    {
+      "id": "dreagen",
+      "name": "Dreagen",
+      "url": "https://dreagen.ai/",
+      "operator": "梦创词元(北京)科技有限责任公司",
+      "operator_status": "self_reported_on_official_about_page",
+      "site_status": "accessible",
+      "individual_vietnam_eligibility": "not_confirmed",
+      "upfront_cost": "officially_claimed_free_for_creator_promotion_no_deposit",
+      "media_scope": "task-provided_or_licensed_promo_clips",
+      "full_episode_own_site_rights": "not_found",
+      "monetization": "qualified_purchase_commission_posting_incentive_other_agreed_income",
+      "payout": "USD_outside_mainland_china_Payoneer_example_usually_1_to_2_months_after_order_month_minimum_unknown",
+      "evidence_status": "official_claims_observed_no_independent_payout_proof_found",
+      "sources": [
+        "https://dreagen.ai/en/faq/",
+        "https://dreagen.ai/en/creators/",
+        "https://dreagen.ai/en/about/"
+      ]
+    },
+    {
+      "id": "ecomobi",
+      "name": "Ecomobi Passio",
+      "url": "https://ecomobi.com/",
+      "operator": "Ecomobi",
+      "operator_status": "self_reported_on_official_site",
+      "site_status": "short_drama_campaign_page_accessible_passio_signup_route_public",
+      "individual_vietnam_eligibility": "campaign_page_says_publishers_any_country_but_account_approval_and_follower_requirements_conflict_across_guides",
+      "upfront_cost": "standard_account_claimed_free_no_deposit",
+      "media_scope": "authorized_free_episode_promotional_footage_only_for_specific_campaign; paid_episode_footage_prohibited",
+      "full_episode_own_site_rights": "not_granted_by_affiliate_campaign",
+      "monetization": "30_percent_of_valid_in_app_recharge_cps_short_drama_and_reelshort_offers",
+      "payout": "campaign_commission_credited_to_passio_t_plus_1; vietnamese_guide_claims_local_bank_threshold_555556_vnd_and_withdrawal_dates_10_25_dashboard_confirmation_required",
+      "evidence_status": "official_self_published_campaign_and_payout_guides_not_independently_verified",
+      "sources": [
+        "https://ecomobi.com/short-drama-affiliate-program/",
+        "https://ecomobi.com/vi/kiem-tien-voi-ecomobi-social-selling-platform/",
+        "https://ecomobi.com/terms-of-use/"
+      ]
+    },
+    {
+      "id": "cdramaboss",
+      "name": "CDRAMABOSS / 剧老板",
+      "url": "https://cdramaboss.com/",
+      "operator": "杭州小五和她的兄弟们科技有限公司",
+      "operator_status": "listed_in_official_site_footer_not_independently_verified",
+      "site_status": "accessible_preview_application_form_reported_unconnected",
+      "individual_vietnam_eligibility": "not_confirmed",
+      "upfront_cost": "site_claims_join_channel_and_content_claim_are_free_optional_localization_tools_prepaid",
+      "media_scope": "licensed_content_and_allocated_youtube_channel_as_agreed",
+      "full_episode_own_site_rights": "not_found",
+      "monetization": "three_party_revenue_share_after_channel_monetization",
+      "payout": "monthly_20th_claimed_contract_terms_apply_threshold_and_method_unknown",
+      "evidence_status": "official_marketing_claims_preview_form_not_connected_no_independent_payout_proof_found",
+      "sources": [
+        "https://cdramaboss.com/"
+      ]
+    },
+    {
+      "id": "lsnong",
+      "name": "LSNong distribution alliance",
+      "url": "https://www.lsnong.com/distribute.html",
+      "operator": "not_identified_on_checked_page",
+      "operator_status": "unknown",
+      "site_status": "accessible",
+      "individual_vietnam_eligibility": "not_confirmed_b2b_channel_or_local_agent_fit",
+      "upfront_cost": "not_published",
+      "media_scope": "per-title-channel-and-term-license; modification restrictions",
+      "full_episode_own_site_rights": "not_confirmed",
+      "monetization": "valid-view-settlement_or_revenue-share_by-agreement",
+      "payout": "period_and_method_negotiated",
+      "evidence_status": "official_self-published_offer_terms_not_independently_verified",
+      "sources": [
+        "https://www.lsnong.com/distribute.html"
+      ]
+    },
+    {
+      "id": "dramacps",
+      "name": "DramaCPS",
+      "url": "https://dramacps.com/",
+      "operator": "not_identified_in_checked_terms",
+      "operator_status": "unknown",
+      "site_status": "accessible",
+      "individual_vietnam_eligibility": "not_confirmed_terms_require_age_18",
+      "upfront_cost": "not_explicitly_stated",
+      "media_scope": "affiliate_campaign_links_and_assets",
+      "full_episode_own_site_rights": "not_found",
+      "monetization": "45_to_65_percent_claimed_varies_by_offer",
+      "payout": "minimum_100_usd_open_from_8th_monthly_approximately_15_business_days_methods_unknown",
+      "evidence_status": "terms_are_self-published_no_independent_payout_proof_found",
+      "sources": [
+        "https://dramacps.com/",
+        "https://dramacps.com/terms",
+        "https://dramacps.com/news/dramacps-monthly-payouts"
+      ]
+    },
+    {
+      "id": "manjugongchang",
+      "name": "Manju Gongchang / 漫剧工场",
+      "url": "https://manjugongchang.com/",
+      "operator": "not_identified_on_checked_public_distribution_page",
+      "operator_status": "unknown",
+      "site_status": "accessible",
+      "individual_vietnam_eligibility": "buyer_must_submit_territory_language_and_distribution_channel",
+      "upfront_cost": "license_cost_and_schedule_negotiated_per_title",
+      "media_scope": "title-specific_rights_checked_with_holder",
+      "full_episode_own_site_rights": "possible_only_if_individually_licensed_not_publicly_granted",
+      "monetization": "buyout_or_revenue_share_by_agreement",
+      "payout": "not_published",
+      "evidence_status": "official_platform_claims_not_title-specific-license-verification",
+      "sources": [
+        "https://manjugongchang.com/distribution",
+        "https://www.manjugongchang.com/distribution/licensing?side=buyer"
+      ]
+    },
+    {
+      "id": "aola",
+      "name": "Aola Animation / 奥拉动漫",
+      "url": "https://www.aolacg.com/",
+      "operator": "Suzhou Aola Animation Technology Co., Ltd.",
+      "operator_status": "self_reported_on_official_site",
+      "site_status": "accessible",
+      "individual_vietnam_eligibility": "no_public_affiliate_entry_found",
+      "upfront_cost": "not_published",
+      "media_scope": "per-project-original-ip-licensing-and-distribution-negotiation",
+      "full_episode_own_site_rights": "not_confirmed",
+      "monetization": "not_published",
+      "payout": "not_published",
+      "evidence_status": "business_contact_found_no-open-license-or-payout-terms",
+      "sources": [
+        "https://www.aolacg.com/",
+        "https://www.aolacg.com/about/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "campaign_id": "dbx2plz",
+  "verified": false,
+  "grantor": null,
+  "license_evidence": null,
+  "territories": [],
+  "languages": [],
+  "platforms": [],
+  "valid_until": null,
+  "commercial_use": false,
+  "allow_edit": false,
+  "allow_translate": false,
+  "allow_subtitles": false,
+  "allow_voiceover": false,
+  "allow_original_audio": false,
+  "asset_sha256": null
+}
