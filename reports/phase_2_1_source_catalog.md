@@ -1,5 +1,7 @@
 # Phase 2.1 — Danh mục phim và kiểm tra nguồn
 
+> **Ghi chú trạng thái:** Tài liệu này là kết quả lịch sử của Phase 2.1. Mục tiêu hiện tại là tìm trực tiếp tác giả/studio theo [Phase 2.2](phase_2_2_direct_creators.md). Các title dưới đây chỉ là trang xem để nghiên cứu, không được xác nhận quyền Việt hóa hoặc tái phân phối.
+
 **Ngày rà soát:** 14-12-2026 (Asia/Bangkok)
 **Phạm vi:** nguồn xem công khai tại Trung Quốc; không tải video, không liên hệ chủ thể quyền, không xử lý media.
 

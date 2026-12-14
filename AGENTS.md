@@ -2,7 +2,7 @@
 
 ## Mục tiêu hiện tại
 
-- Phase 2.1 — Source First: tìm phim AI/漫剧 Trung Quốc đã hoàn chỉnh, đánh giá nguồn xem chính thức, xác minh chủ thể quyền và xin cấp phép Việt hóa/tái phân phối. Mọi trao đổi và tài liệu phải bằng tiếng Việt.
+- Phase 2.2 — Direct Creator Sourcing: tìm cá nhân/studio Trung Quốc trực tiếp sản xuất AI漫剧, xác minh chuỗi quyền và xin cấp phép thử Việt hóa/tái phân phối. Báo cáo và trao đổi với chủ dự án bằng tiếng Việt; tin nhắn xin phép viết song ngữ Trung–Việt.
 - Chủ dự án đã từ chối pilot motion-comic tự sản xuất. Không tự sáng tác, vẽ hình, tạo phim AI, xây website/dashboard hoặc nghiên cứu affiliate.
 
 ## Quy tắc nghiên cứu
@@ -21,3 +21,4 @@
 - Với dữ liệu mới, cập nhật ngày kiểm tra và thay đổi cả PROJECT_STATUS.md lẫn báo cáo Phase 0 khi kết luận bị ảnh hưởng.
 - Phase 1 (Dreagen MCP) chỉ thực hiện sau khi người dùng chấp thuận tích hợp. Chỉ bắt đầu với thao tác đọc; mọi thao tác làm thay đổi tài khoản hoặc đăng bài cần xác nhận riêng.
 - Pipeline Phase 2 đã có nhưng đang đóng băng. Không phát triển thêm pipeline trước khi có title thực tế đủ quyền. Chỉ nhận, đọc, dịch, lồng tiếng, dựng hoặc phát hành nội dung cụ thể sau khi văn bản cấp quyền đã được rà soát cho đúng asset, lãnh thổ, ngôn ngữ, nền tảng, thời hạn và các quyền tương ứng, và chủ dự án đã chọn title.
+- Báo cáo hiện tại nằm ở `reports/phase_2_2_direct_creators.md`. Có 11 đầu mối và 5 thư xin phép chưa gửi; chưa có nguồn nào được xác nhận quyền phù hợp hoặc đồng ý thử không ứng trước. Không xem link công khai, lời “原创”, ghi nguồn hoặc cho phép đăng lại là quyền dịch, chỉnh sửa, phát hành quốc tế hay thương mại hóa.
