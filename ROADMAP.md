@@ -2,27 +2,32 @@
 
 ## Phase 0 — Khảo sát ban đầu
 
-**Hoàn thành — 14-12-2026.** Nghiên cứu nền tảng, thị trường phim ngắn AI Trung Quốc, điều khoản và mô hình phân phối. Kết quả lưu trong [báo cáo Phase 0](reports/phase_0_report.md).
+**Hoàn thành.** Báo cáo lịch sử: [Phase 0](reports/phase_0_report.md).
 
 ## Phase 1 — Affiliate và Dreagen/Ecomobi
 
-**Đã hoàn tất theo phạm vi Phase 1; tạm dừng mở rộng.** Đã kiểm thử Dreagen MCP chỉ đọc và ghi nhận offer Ecomobi. Chưa có video/offer đủ quyền để đăng. Báo cáo lịch sử: [Phase 1](reports/phase_1_report.md). Không tiếp tục nghiên cứu affiliate trong Phase 2.
+**Đã hoàn thành trong phạm vi cũ; hiện dừng.** Báo cáo lịch sử: [Phase 1](reports/phase_1_report.md). Không tiếp tục nghiên cứu affiliate.
 
-## Phase 2 — Tăng trưởng kênh phim AI tiếng Việt
+## Phase 2 — Social Media Growth
 
-**Đang thực hiện — 14-12-2026.**
+**Đã đổi mục tiêu.** Pilot motion-comic tự sản xuất bị chủ dự án từ chối; không tiếp tục sáng tác hoặc tạo phim AI. Báo cáo Phase 2 cũ được giữ làm lịch sử, không còn là hướng hoạt động.
 
-1. Nghiên cứu kênh/định dạng có view công khai; hoàn tất báo cáo đối thủ, nhịp kể và content tests.
-2. Tìm source phim Trung Quốc có giấy phép công khai: hiện chưa có candidate miễn phí với quyền Việt Nam, dịch/lồng tiếng/chỉnh sửa và phân phối công khai.
-3. Xây pipeline local: license gate → nhận dạng lời thoại → xuất tệp để Codex dịch → TTS local → SRT → FFmpeg preview → người dùng duyệt → gói metadata đăng thủ công → CSV tăng trưởng. **Đã triển khai; FFmpeg/dependencies local đã cài. Chưa chạy trên phim Trung Quốc có license.**
-4. Chuẩn bị nhận diện kênh, mô tả, pilot script, caption và lịch thử nghiệm.
-5. **Đã tạo** video pilot motion-comic gốc 32,32 giây, 720×1280/20 fps, bằng hình tự tạo và TTS local; SRT tiếng Việt đi kèm. Bản nháp nằm trong `local/drafts/`, chưa đăng. Xem và duyệt trước khi phát hành.
-6. Theo dõi views, retention, engagement và tăng followers theo từng nền tảng.
+## Phase 2.1 — Source First
 
-**Cổng quyền:** video nguồn chỉ được đưa vào pipeline sau khi có giấy phép bằng văn bản cho đúng asset, bên cấp có thẩm quyền, VN, tiếng Việt, kênh, thời hạn, download hợp pháp, dịch, phụ đề, lồng tiếng, chỉnh sửa, phân phối và kiếm tiền. Script fail-closed nếu thiếu trường hoặc SHA-256 không khớp.
+**Đang thực hiện — 14-12-2026.** Mục tiêu duy nhất là tìm phim AI Trung Quốc đã sản xuất hoàn chỉnh để xem xét xin quyền Việt hóa và tái phân phối.
 
-**Cổng đăng:** chỉ tạo gói đăng sau khi người dùng đã xem/approve đúng hash của preview. Xuất bản công khai luôn do người dùng thực hiện thủ công.
+1. Lập danh sách phim thật có link xem chính thức, tập, phong cách được nền tảng ghi nhãn, chỉ số công khai và tóm tắt. [Danh mục 20 đầu mối](reports/phase_2_1_source_catalog.md) đã được lập.
+2. Phân biệt tác giả, người đăng, nền tảng phân phối và chủ thể có quyền cấp lại. Không coi video có thể xem, lời ghi “AI”, lượt xem cao hoặc tài khoản đăng tải là bằng chứng quyền.
+3. Xin xác nhận chuỗi quyền, quyền khai thác tại Việt Nam, tiếng Việt, kênh, thời hạn, download nguồn hợp pháp, dịch/phụ đề/lồng tiếng/chỉnh sửa, phân phối công khai và kiếm tiền. Mẫu tiếng Trung đã soạn; chưa gửi.
+4. Chỉ sau khi có giấy phép đủ phạm vi và chủ dự án chọn phim, dùng pipeline hiện có. Không phát triển pipeline mới trong lúc chưa có nguồn được cấp quyền.
 
-## Hướng đã tạm dừng
+### Trạng thái quyền và sản xuất
 
-Affiliate, Dreagen, Ecomobi và phát triển website/dashboard đều tạm dừng. Tài liệu Phase 0/1 chỉ giữ làm lịch sử, không tiếp tục nghiên cứu lại trong Phase 2.
+- Chưa có title được cấp quyền; chưa lấy hoặc xử lý video.
+- 20 trang 河马剧场 là đầu mối xem xét, không phải giấy phép. Nhiều trang không nêu AI, tác giả gốc hoặc thời lượng.
+- Không tự sáng tác, vẽ hình, tạo motion-comic, xây website/dashboard, nghiên cứu affiliate, liên hệ thay chủ dự án hoặc đăng công khai.
+- Pilot cũ bị từ chối và lưu trong thư mục local bị Git ignore; không sử dụng.
+
+## Cổng quyền trước khi xử lý
+
+Phải xác minh bên cấp có quyền cấp lại đúng title/asset và có văn bản bao gồm Việt Nam, tiếng Việt, nền tảng, thời hạn, nhận bản nguồn hợp pháp, dịch/phụ đề/lồng tiếng/chỉnh sửa, phát hành công khai và quyền kiếm tiền. Nếu thiếu bất kỳ mục thiết yếu nào, không đưa asset vào pipeline.

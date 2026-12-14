@@ -1,5 +1,7 @@
 # Nghiên cứu Phase 2 — Tăng trưởng kênh phim AI tiếng Việt
 
+> **Lưu ý trạng thái — 14-12-2026:** tài liệu này ghi nghiên cứu Phase 2 cũ. Pilot tự sản xuất đã bị chủ dự án từ chối; không sáng tác hoặc tạo phim AI. Mục tiêu hiện tại chỉ là tìm phim đã hoàn chỉnh và xác minh quyền. Xem [danh mục Phase 2.1](../reports/phase_2_1_source_catalog.md).
+
 **Ngày kiểm tra:** 14-12-2026 (Asia/Bangkok)  
 **Phạm vi:** kênh/định dạng tại Việt Nam, quyền tái phân phối, công cụ local.  
 **Lưu ý:** số liệu YouTube là số công khai tại thời điểm trang/snippet được quan sát; không có quyền truy cập retention nội bộ của các kênh.

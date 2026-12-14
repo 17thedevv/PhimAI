@@ -1,4 +1,6 @@
-# Báo cáo Phase 2 — Social Media Growth
+# Báo cáo Phase 2 — Social Media Growth (lịch sử)
+
+> **Đã bị thay thế ngày 14-12-2026:** chủ dự án từ chối pilot motion-comic tự sản xuất và chuyển sang Phase 2.1 — Source First. Không tiếp tục sáng tác/tạo phim AI, dùng pilot, phát triển pipeline, làm website/dashboard, nghiên cứu affiliate hoặc đăng nội dung. Báo cáo này chỉ lưu kết quả lịch sử; xem [danh mục phim và quyền Phase 2.1](phase_2_1_source_catalog.md) và [trạng thái hiện tại](../PROJECT_STATUS.md).
 
 **Ngày:** 14-12-2026 (Asia/Bangkok)  
 **Trạng thái:** nghiên cứu, pipeline local, metrics tracker và pilot gốc đã hoàn tất; chưa có phim Trung Quốc đủ quyền để Việt hóa.
@@ -84,5 +86,5 @@ Lệnh `metrics add/report` lưu CSV trong `local/metrics/social_metrics.csv` (�
 - [Nghiên cứu Phase 2](../research/phase2_social_growth.md)
 - [Brand kit](../brand/channel_kit.md)
 - [Pipeline](../scripts/phase2_pipeline.py)
-- [Script tạo pilot gốc](../scripts/create_original_pilot.py)
+- Script tạo pilot đã được gỡ sau khi chủ dự án từ chối; xem ghi chú lịch sử ở đầu báo cáo này.
 - [Hướng dẫn chạy](../automation/README.md)

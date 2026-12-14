@@ -1,4 +1,6 @@
-# Phase 2 pipeline — local, quyền trước
+# Pipeline Phase 2 — local, đang đóng băng
+
+Pipeline dưới đây đã được tạo trong Phase 2 trước đó. Hướng Phase 2.1 hiện chỉ tìm nguồn và xác minh quyền; không phát triển pipeline thêm, không lấy hoặc xử lý footage. Chỉ dùng pipeline sau khi có giấy phép bằng văn bản đủ phạm vi và chủ dự án chọn title.
 
 Pipeline dành cho phim đã có văn bản cấp quyền cụ thể. Nó không tải phim, không gọi API trả phí, không tự đăng bài và không lưu dữ liệu metrics trong Git. Template quyền ban đầu luôn ở trạng thái chưa xác minh.
 
@@ -86,14 +88,6 @@ python scripts/phase2_pipeline.py metrics report
 
 CSV được lưu tại `local/metrics/social_metrics.csv` (đã loại khỏi Git). Mỗi lần nhập là snapshot; không cào nền tảng, không dùng bot và không tạo lượt xem/tương tác giả.
 
-## Pilot nguyên bản và trạng thái
+## Trạng thái nguồn
 
-Pilot motion-comic nguyên bản được dựng bằng script riêng, không lấy footage/phim bên ngoài:
-
-```powershell
-python scripts/create_original_pilot.py
-```
-
-Đầu ra mặc định là `local/drafts/ten_phut_truoc_ngay_zero.mp4`; ghi đè rõ ràng bằng `--overwrite`. Script tạo hình bằng Pillow, tổng hợp thoại bằng VieNeu-TTS ONNX local và ghép video bằng FFmpeg. Phụ đề tiếng Việt nằm ở SRT sidecar cùng thư mục assets, chưa burn-in vào MP4. Chỉ dùng cho bản nháp; chưa đăng.
-
-FFmpeg/FFprobe 9.1 và dependencies Phase 2 đã được cài local trong workspace; thư mục `tools/ffmpeg/`, `.venv/`, model cache và `local/` được Git ignore. Chưa có phim Trung Quốc đủ license, vì vậy chưa chạy pipeline rights-gated trên phim nguồn. Xem [research/phase2_social_growth.md](../research/phase2_social_growth.md) và [PROJECT_STATUS.md](../PROJECT_STATUS.md).
+Chưa có title đủ quyền. Chưa tải, xử lý, dịch, lồng tiếng, dựng hoặc đăng phim. Pilot tự sản xuất cũ đã bị chủ dự án từ chối; script tạo pilot đã được gỡ khỏi repository. Bản nháp local bị Git ignore chỉ còn làm hồ sơ lịch sử, không dùng hoặc phát hành. Xem [danh mục Phase 2.1](../reports/phase_2_1_source_catalog.md) và [PROJECT_STATUS.md](../PROJECT_STATUS.md).

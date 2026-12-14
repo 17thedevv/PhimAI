@@ -1,4 +1,6 @@
-# Bộ nhận diện và nội dung kênh (bản nháp)
+# Bộ nhận diện và nội dung kênh (lưu trữ, không sử dụng)
+
+> **Đã ngừng ngày 14-12-2026:** pilot motion-comic tự sản xuất bị chủ dự án từ chối. Không tiếp tục dùng kịch bản, tagline, nhận diện hoặc nội dung ở tài liệu lịch sử này. Hướng hiện tại chỉ tìm nguồn phim đã sản xuất và xác minh quyền.
 
 **Tên đề xuất:** Ngày Tái Sinh  
 **Tagline:** Sống lại một lần — lật ngược số phận.  
@@ -33,7 +35,7 @@ Phim truyện dọc tiếng Việt về tận thế, sinh tồn, trọng sinh, h
 
 ### Pilot video 32,32 giây — bản nháp local, chưa đăng
 
-Tệp: `local/drafts/ten_phut_truoc_ngay_zero.mp4` (720×1280, 20 fps); phụ đề lời thoại là SRT tiếng Việt đi kèm, chưa burn-in vào MP4. Đây là motion-comic nguyên bản dùng hình tự tạo, lời Việt và giọng preset VieNeu-TTS; không chứa footage/nhạc bên thứ ba. Mở video và caption cạnh tệp để duyệt thủ công.
+Tệp: `local/drafts/ten_phut_truoc_ngay_zero.mp4` (720×1280, 20 fps); phụ đề lời thoại là SRT tiếng Việt đi kèm, chưa burn-in vào MP4. Đây là motion-comic nguyên bản dùng hình tự tạo, lời Việt và giọng preset VieNeu-TTS; không chứa footage/nhạc bên thứ ba. Chủ dự án đã từ chối pilot này; bản lưu local không được duyệt hoặc sử dụng.
 
 ### Kịch bản teaser 55 giây — bản phát triển tiếp theo
 

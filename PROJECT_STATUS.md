@@ -1,41 +1,36 @@
-# Trạng thái dự án
+# Trạng thái dự án PhimAI
 
 **Cập nhật:** 14-12-2026 (Asia/Bangkok)
-**Giai đoạn:** Phase 2 — Social Media Growth
-**Mục tiêu hiện tại:** xây dựng kênh phim AI tiếng Việt, thử định dạng và tích lũy người xem. Affiliate, Dreagen/Ecomobi và website đang tạm dừng.
 
-## Đã hoàn thành trong Phase 2
+**Giai đoạn:** Phase 2.1 — Source First
+**Mục tiêu duy nhất:** tìm phim AI/漫剧 Trung Quốc đã phát hành, xác minh chủ thể quyền và xin phép Việt hóa, tái phân phối khi có văn bản đủ phạm vi.
 
-- Đọc lại trạng thái và báo cáo Phase 0/1 trước khi đổi mục tiêu; giữ nguyên các tài liệu đó làm lịch sử.
-- Nghiên cứu kênh Việt có view công khai, thời lượng, genre và format; tổng hợp vào [nghiên cứu Phase 2](research/phase2_social_growth.md).
-- Tìm chính sách hợp tác/rights cho nguồn phim Trung Quốc: chưa tìm thấy catalog miễn phí có giấy phép rõ cho Việt Nam, tiếng Việt, biên tập và phân phối công khai. Không tải/ghi lại/xử lý footage.
-- Tạo [pipeline Phase 2](scripts/phase2_pipeline.py) có quyền fail-closed, xác minh SHA-256, faster-whisper, xuất JSON cho Codex dịch, tạo phụ đề, TTS VieNeu local, dựng preview dọc bằng FFmpeg, human approval, metadata đăng thủ công và metrics CSV.
-- Chọn công cụ: faster-whisper 1.2.1 (MIT) và VieNeu-TTS 3.8.7 (Apache-2.0 theo model card; không dùng API hosted); loại ZeroTTS preset khỏi phát hành vì model card chỉ cho evaluation/demo.
-- Cài FFmpeg/FFprobe 9.1 build local, checksum khớp upstream; cài dependencies Python vào `.venv` (đã bị Git ignore).
-- Soạn bộ nhận diện “Ngày Tái Sinh”, SVG logo/banner, channel description, pilot teaser script, caption và lịch thử trong [brand kit](brand/channel_kit.md).
-- Tạo pilot motion-comic nguyên bản 32,32 giây, 720×1280/20 fps, bằng hình tự vẽ, VieNeu-TTS local và FFmpeg; SRT tiếng Việt đi kèm. Bản nháp chỉ nằm trong `local/drafts/`, chưa đăng. Kịch bản không dùng phim/footage hay âm thanh bên thứ ba.
-- Cập nhật [ROADMAP](ROADMAP.md), hướng dẫn [automation](automation/README.md) và quy tắc project.
+## Kết quả Phase 2.1
 
-## Blocker và giới hạn hiện tại
+- Đã lập [danh mục 20 series để xem xét](reports/phase_2_1_source_catalog.md) từ trang xem chính thức của 河马剧场. Các trang công khai tiêu đề, nội dung tóm tắt, tập và nhãn như 仿真人动态漫/3D漫; một số hiển thị số người theo dõi. Thời lượng từng tập, tác giả/đơn vị sản xuất, quyền cấp lại và tình trạng tiếng Việt chưa được công khai đầy đủ.
+- Đây là **20 đầu mối xem xét**, chưa phải 20 tác phẩm đã xác minh chắc chắn là AI. Nhãn động họa/3D không tự chứng minh tác phẩm được tạo bằng AI, có hội thoại/diễn xuất theo yêu cầu, hoặc có quyền tái phân phối. Cần xem mẫu và xác nhận metadata với bên nắm quyền.
+- Chưa có phim nào có giấy phép phù hợp cho Việt Nam, tiếng Việt, dịch/phụ đề/lồng tiếng/chỉnh sửa, phát hành công khai và kiếm tiền. Không tải, xử lý hoặc đăng phim.
+- Đã tìm thấy đường liên hệ bản quyền của 河马剧场 và luồng yêu cầu mua quyền thành phẩm qua 漫剧工场; chưa gửi liên hệ. Mẫu tiếng Trung xin xác nhận quyền nằm trong báo cáo danh mục.
+- Đã tìm một số bài do tài khoản tự đăng, nhưng chỉ một nguồn tự nhận là AI và tự sản xuất: nguồn này ghi rõ chỉ chia sẻ, không thương mại, cấm đăng lại và là tác phẩm fan-made. Không thể coi đó là nguồn tái phân phối khả thi.
 
-- Chưa có title/video Trung Quốc kèm quyền tái phân phối/Việt hóa đủ scope. Vì vậy chưa có video Việt hóa hợp pháp từ nguồn Trung Quốc.
-- Chưa có title/video Trung Quốc kèm quyền tái phân phối/Việt hóa đủ scope; pipeline nguồn được triển khai nhưng chưa chạy trên phim có license.
-- Không chạy bộ test theo yêu cầu phát triển hiện tại. Chưa đăng nội dung hoặc tạo tài khoản mạng xã hội.
-- Tên “Ngày Tái Sinh” là đề xuất; chưa kiểm tra handle/trademark, chưa tạo hoặc đăng ký tài khoản.
+## Thay đổi định hướng
 
-## Bước tiếp theo
+- Chủ dự án đánh giá pilot motion-comic tự sản xuất không đạt yêu cầu. Pilot bị đánh dấu **không được duyệt**; dừng sáng tác, vẽ hình và tạo phim AI nguyên bản.
+- Đã ngừng script tạo pilot khỏi repository. Không xóa tệp nháp local đã bị Git ignore; tệp này là bản lưu lịch sử bị từ chối, không được dùng hoặc phát hành.
+- Pipeline Phase 2 giữ ở trạng thái **đóng băng**. Không phát triển hoặc chạy trên nội dung cụ thể cho tới khi có quyền bằng văn bản và chủ dự án chọn title.
+- Dừng affiliate, Dreagen, Ecomobi, website/dashboard, xây thương hiệu mới và đăng công khai.
 
-1. Người dùng xem và duyệt bản pilot cùng caption; chỉ tự đăng sau khi phê duyệt nội dung và kênh.
-2. Nếu chọn nguồn Trung Quốc: lấy văn bản license từ chủ sở hữu/đơn vị được ủy quyền, bảo đảm scope VN/tiếng Việt/nền tảng và quyền chuyển thể; xác minh bằng template pipeline trước khi nhận asset.
-3. Dùng [tracker metrics](automation/README.md) để nhập snapshot analytics gốc; so sánh retention và follows trên mỗi 1.000 lượt xem.
-4. Kiểm tra tên/handle và tạo kênh do người dùng tự thao tác.
+## Việc cần quyết định
+
+1. Chủ dự án xem trực tiếp 5 link ưu tiên trong báo cáo danh mục và chọn title muốn hỏi quyền.
+2. Sau khi chọn, gửi yêu cầu xin quyền bằng tiếng Trung tới đầu mối chính thức phù hợp. Bản nháp đã chuẩn bị, chưa gửi.
+3. Chỉ sau khi có chứng cứ chuỗi quyền và giấy phép được rà soát cho title, vùng lãnh thổ, tiếng Việt, nền tảng, thời hạn, tải nguồn, dịch, lồng tiếng, chỉnh sửa, phân phối và kiếm tiền mới dùng pipeline sẵn có.
 
 ## Tệp chính
 
-- [Báo cáo Phase 2](reports/phase_2_report.md)
-- [Nghiên cứu kênh, định dạng và quyền](research/phase2_social_growth.md)
-- [Bộ nhận diện và nội dung](brand/channel_kit.md)
-- [Pipeline Python](scripts/phase2_pipeline.py)
-- [Hướng dẫn chạy pipeline](automation/README.md)
+- [Danh mục và rà soát quyền Phase 2.1](reports/phase_2_1_source_catalog.md)
+- [Báo cáo Phase 2 lịch sử](reports/phase_2_report.md)
+- [Lộ trình](ROADMAP.md)
+- [Pipeline hiện có — đang đóng băng](scripts/phase2_pipeline.py)
 - [Báo cáo Phase 0](reports/phase_0_report.md)
 - [Báo cáo Phase 1](reports/phase_1_report.md)
